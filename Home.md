@@ -1,8 +1,11 @@
-Welcome to the chatmcp wiki!
+# chatmcp wiki
 
 ## 開発メモ
 
-Linuxでのビルドや起動
+### Linuxでのビルドや起動
+
+
+ビルド
 
 ```shell
 $ flutter build linux --release
