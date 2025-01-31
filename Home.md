@@ -5,7 +5,12 @@
 ### Linuxでのビルドや起動
 
 
-ビルド
+普通のビルド
+```shell
+$ flutter run -d linux
+```
+
+成果物を作るビルド
 
 ```shell
 $ flutter build linux --release
